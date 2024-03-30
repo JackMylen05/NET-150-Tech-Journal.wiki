@@ -1,0 +1,1 @@
+In this lab, we used Packet Tracer to set up a small network with four computers and a switch. By exploring ARP tables and Ethernet connections, we deepened our understanding of how devices communicate. Configuring IPs and troubleshooting connections helped solidify our grasp of networking concepts.
