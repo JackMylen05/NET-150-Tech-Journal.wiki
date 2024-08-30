@@ -1,1 +1,0 @@
-To configure static ip routes, you must first enter config terminal. Then, you have to tell the router where to route ip addresses. An example of a command line would be: R1(config)#ip route 192.168.30.0 255.255.255.0 10.10.20.2 
