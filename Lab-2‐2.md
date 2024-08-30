@@ -1,1 +1,0 @@
-I learned how to use Wireshark in combination with the ping command in CMD. Additionally, I learned where to find MAC addresses and IPv4 Addresses in the information Wireshark returns to me.
