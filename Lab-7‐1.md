@@ -1,1 +1,0 @@
-In the Packet Tracer part of the lab, I learned by doing how to set up the subnetting plan. I had trouble getting the routers to connect across the networks, showing me how important it is to set up routers correctly. This experience taught me the importance of planning and careful router setup for future network setups.
