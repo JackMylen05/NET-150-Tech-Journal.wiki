@@ -1,1 +1,0 @@
-To connect to a router, I had to use the correct configuration of IP addresses and default gateways to allow connections between devices on different networks.
