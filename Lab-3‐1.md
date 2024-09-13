@@ -1,0 +1,1 @@
+In this lab, I observed and analyzed the ARP operations between hosts on a LAN, focusing on how MAC and IP addresses interact. Some commands I found helpful were sudo ip -s -s neigh flush all, since sudo arp -d didn't work for me. 
