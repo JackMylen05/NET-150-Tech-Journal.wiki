@@ -1,0 +1,1 @@
+In this lab, I created a simple network with 4 computers and a switch in Packet Tracer. I learned how ARP and Ethernet work together by setting up IP addresses, checking ARP tables, and viewing the switch's MAC address table. The commands I used were arp -a and show mac-address-table. I did not run into any problems.
