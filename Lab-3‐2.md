@@ -1,0 +1,1 @@
+In this lab, we analyzed traffic on a Layer 2 LAN by capturing and examining ICMP packets sent between different LANs and within the same LAN. The useful commands for this assignment were ipconfig/ifconfig and ping. 
