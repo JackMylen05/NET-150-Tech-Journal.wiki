@@ -1,0 +1,3 @@
+- You can use simulation mode by clicking on the simulation button in the bottom right of Packet Tracer. You can then go through the packets being sent by clicking on the capture/forward button. You then can filter for the packets you want to view by clicking on the filter button in the bottom right.
+- You can save configs on routers by clicking on the Save NVRAM in the config tab in packet tracer. 
+- An easy way to filter for a small amount of packet types in simulation mode is to click on the show all/none button and then editing the filters to only show the packet types you want. 
