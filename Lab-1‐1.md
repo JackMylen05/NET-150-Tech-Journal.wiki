@@ -1,0 +1,1 @@
+In this lab, I configured my VM network settings and conducted network discovery tests using various command-line tools. Some commands I used were ipconfig/ifconfig /all, tracert, ping, and nslookup. I had no issues when doing this lab.
